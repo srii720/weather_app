@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.weatherapp-merged_res-35:/layout_item_forecast.xml.flat",
+        "source": "com.example.weatherapp-main-37:/layout/item_forecast.xml"
+    },
+    {
+        "merged": "com.example.weatherapp-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "com.example.weatherapp-main-37:/layout/activity_main.xml"
+    }
+]

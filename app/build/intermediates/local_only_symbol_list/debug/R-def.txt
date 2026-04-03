@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+id btnSearch
+id etCity
+id ivForecastIcon
+id ivWeatherIcon
+id llDetails
+id progressBar
+id rvForecast
+id tvCityName
+id tvCondition
+id tvDate
+id tvFeelsLike
+id tvForecastCondition
+id tvForecastTemp
+id tvHumidity
+id tvTemperature
+id tvWindSpeed
+layout activity_main
+layout item_forecast
+string app_name
+string feels_like
+string humidity
+string search_hint
+string temp_format
+string temp_unit
+string wind_speed
+style Theme.WeatherApp

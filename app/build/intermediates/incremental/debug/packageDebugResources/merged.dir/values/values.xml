@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_color">#FFD700</color>
+    <color name="black">#FF000000</color>
+    <color name="card_bg">#33FFFFFF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0FFFFFF</color>
+    <color name="weather_bg_end">#00f2fe</color>
+    <color name="weather_bg_start">#4facfe</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Weather App</string>
+    <string name="feels_like">Feels like: %1$.1f°C</string>
+    <string name="humidity">Humidity: %1$d%%</string>
+    <string name="search_hint">Enter city name</string>
+    <string name="temp_format">%1$d°C</string>
+    <string name="temp_unit">°C</string>
+    <string name="wind_speed">Wind: %1$.1f m/s</string>
+    <style name="Theme.WeatherApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/weather_bg_start</item>
+        <item name="colorPrimaryVariant">@color/weather_bg_end</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_color</item>
+        <item name="colorSecondaryVariant">@color/accent_color</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/weather_bg_start</item>
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>
+</resources>
