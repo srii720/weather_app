@@ -32,6 +32,21 @@ class MainActivity : AppCompatActivity() {
 
         // Fetch a default city on start
         viewModel.fetchWeather("London")
+        
+        startFloatingAnimation()
+    }
+
+    private fun startFloatingAnimation() {
+        binding.ivWeatherIcon.animate()
+            .translationYBy(-20f)
+            .setDuration(2000)
+            .withEndAction {
+                binding.ivWeatherIcon.animate()
+                    .translationYBy(20f)
+                    .setDuration(2000)
+                    .withEndAction { startFloatingAnimation() }
+                    .start()
+            }.start()
     }
 
     private fun setupListeners() {
@@ -84,7 +99,28 @@ class MainActivity : AppCompatActivity() {
                 binding.tvWindSpeed.text = "${it.wind.speed} m/s"
                 binding.tvFeelsLike.text = "${it.main.feelsLike.toInt()}°C"
 
-                val iconUrl = "https://openweathermap.org/img/wn/${it.weather[0].icon}@4x.png"
+                // Animate weather icon
+                binding.ivWeatherIcon.alpha = 0f
+                binding.ivWeatherIcon.scaleX = 0.5f
+                binding.ivWeatherIcon.scaleY = 0.5f
+                binding.ivWeatherIcon.animate()
+                    .alpha(1f)
+                    .scaleX(1f)
+                    .scaleY(1f)
+                    .setDuration(500)
+                    .start()
+
+                // Animate temperature text
+                binding.tvTemperature.alpha = 0f
+                binding.tvTemperature.translationY = 20f
+                binding.tvTemperature.animate()
+                    .alpha(1f)
+                    .translationY(0f)
+                    .setDuration(600)
+                    .setStartDelay(200)
+                    .start()
+
+                val iconUrl = "https://openweathermap.org/img/wn/${it.weather[0].icon}@4x.png"//api for weather app from an open weather api 
                 Glide.with(this)
                     .load(iconUrl)
                     .into(binding.ivWeatherIcon)

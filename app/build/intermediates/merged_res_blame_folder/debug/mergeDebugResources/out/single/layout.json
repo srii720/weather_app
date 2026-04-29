@@ -8,10 +8,6 @@
         "source": "com.example.weatherapp-main-37:/layout/activity_main.xml"
     },
     {
-        "merged": "com.example.weatherapp-mergeDebugResources-34:/layout/item_forecast.xml",
-        "source": "com.example.weatherapp-main-37:/layout/item_forecast.xml"
-    },
-    {
         "merged": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-mergeDebugResources-34:/layout/item_forecast.xml",
         "source": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-main-37:/layout/item_forecast.xml"
     }

@@ -1,23 +1,19 @@
 [
     {
-        "merged": "com.example.weatherapp-debug-35:/drawable_card_background.xml.flat",
-        "source": "com.example.weatherapp-main-37:/drawable/card_background.xml"
+        "merged": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-debug-35:/drawable_card_background.xml.flat",
+        "source": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-main-37:/drawable/card_background.xml"
+    },
+    {
+        "merged": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-debug-35:/drawable_weather_bg.xml.flat",
+        "source": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-main-37:/drawable/weather_bg.xml"
     },
     {
         "merged": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-debug-35:/layout_activity_main.xml.flat",
         "source": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-main-37:/layout/activity_main.xml"
     },
     {
-        "merged": "com.example.weatherapp-debug-35:/drawable_weather_bg.xml.flat",
-        "source": "com.example.weatherapp-main-37:/drawable/weather_bg.xml"
-    },
-    {
         "merged": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-debug-35:/layout_item_forecast.xml.flat",
         "source": "/Users/codingseason/.gradle/daemon/8.13/com.example.weatherapp-main-37:/layout/item_forecast.xml"
-    },
-    {
-        "merged": "com.example.weatherapp-debug-35:/layout_item_forecast.xml.flat",
-        "source": "com.example.weatherapp-main-37:/layout/item_forecast.xml"
     },
     {
         "merged": "com.example.weatherapp-debug-35:/layout_activity_main.xml.flat",

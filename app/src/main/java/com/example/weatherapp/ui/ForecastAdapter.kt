@@ -21,6 +21,17 @@ class ForecastAdapter(private var forecastItems: List<ForecastItem>) :
 
     override fun onBindViewHolder(holder: ForecastViewHolder, position: Int) {
         val item = forecastItems[position]
+        
+        // Add entry animation
+        holder.itemView.alpha = 0f
+        holder.itemView.translationX = 100f
+        holder.itemView.animate()
+            .alpha(1f)
+            .translationX(0f)
+            .setDuration(400)
+            .setStartDelay(position * 50L)
+            .start()
+
         holder.binding.apply {
             // Format date: "2023-10-27 12:00:00" -> "Mon, 12:00"
             val inputFormat = SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.getDefault())
